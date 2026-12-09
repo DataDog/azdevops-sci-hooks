@@ -46,6 +46,7 @@ VALID_DD_SITES = [
     "us5.datadoghq.com",
     "ap2.datadoghq.com",
     "uk1.datadoghq.com",
+    "us7.datadoghq.com",
     "datad0g.com",
 ]
 
